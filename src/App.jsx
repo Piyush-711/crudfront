@@ -16,7 +16,7 @@ function App() {
   const handleChange = (e) => {
     setProduct({ ...product, [e.target.name]: e.target.value });
   };
-const BASE_URL = 'http://localhost:8081';
+const BASE_URL = "http://localhost:8081";
   const handleSubmit = async (e) => {
     e.preventDefault();
     try {
@@ -47,13 +47,13 @@ const BASE_URL = 'http://localhost:8081';
   };
 
   
-  const deleteProduct = async (id) => {
-    if (window.confirm('Are you sure you want to delete this product?')) {
-      await axios.delete(`${BASE_URL}/delete/${id}`);
-      alert('Delete successful');
-      fetchProducts();
-    }
-  };
+  // const deleteProduct = async (id) => {
+  //   if (window.confirm('Are you sure you want to delete this product?')) {
+  //     await axios.delete(`${BASE_URL}/delete/${id}`);
+  //     alert('Delete successful');
+  //     fetchProducts();
+  //   }
+  // };
   
 
   useEffect(() => {
